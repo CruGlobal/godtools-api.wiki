@@ -34,3 +34,20 @@
 
 #### References
  - Translations (M:1)
+
+## Pages
+ - `id` type: `uuid`
+ - `version_id` type: `uuid`
+ - `ordinal` type: `integer`
+ - `content` type: `xml`
+ - `description` type: `text`
+
+## Images
+ - `id` type: `uuid`
+ - `version_id` type: `version_id`
+ - `content` type: `?blob?`
+
+## Page_Images
+ - `id` type: `uuid`
+ - `image_id` type: `uuid`
+ - `page_id` type: `uuid`
