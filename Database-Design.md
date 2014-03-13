@@ -45,7 +45,7 @@
 ## Images
  - `id` type: `uuid`
  - `version_id` type: `version_id`
- - `content` type: `?blob?`
+ - `content` type: `bytea`
 
 ## Page_Images
  - `id` type: `uuid`
