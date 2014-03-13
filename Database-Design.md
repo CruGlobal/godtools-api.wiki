@@ -11,7 +11,7 @@
  - `id` type: `uuid`
  - `package_id` type: `uuid`
  - `translation_id` type: `uuid`
- - `number` type: `integer`
+ - `version_number` type: `integer`
  - `released` type: `boolean`
 
 #### References
