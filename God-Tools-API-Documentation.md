@@ -1,5 +1,5 @@
-# God Tools API Documentation
-### Headers for all requests
+ 
+## Headers for all requests
 These are required for all requests. They can be sent as request headers or request parameters. We recommend request headers.
 
 | Name | Possible Values |  Required | Notes |
@@ -8,7 +8,7 @@ These are required for all requests. They can be sent as request headers or requ
 |interpreter|Positive Integer|no (default: latest)|Represents Interpreter Version. When we change the xml specification in anyway we will increase this value in apps we release. You will need to store this somewhere in your code, preferably a config file.|
 |density|String: High, Medium, Low  |no (default: High)|representing image density as appropriate for requesting device.|
 
-### General Responses for Failures
+## General Responses for Failures
 - 401 - authtentication failed, authentication token was missing or invalid
 - 404 - language/package/item was not found
 - 500 - server issue.
