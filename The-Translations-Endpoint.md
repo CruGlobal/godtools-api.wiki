@@ -13,7 +13,7 @@
 | language | path | String | yes | representing valid language code |
 | package | path | String | no | representing valid package code |
 | compressed | query | String (true, false) | no (default: false) | **when true:** the package(s) requested will be returned in a zipped folder with all pages & images included. **when false:** the XML described below will be returned with references to the configuration files for the resources available for requested packages |
-| version | query | Positive Integer | no (default: latest available version for package) representing a valid version of requested package.| |
+| version | query | Positive Number | no (default: latest available version for package) representing a valid version of requested package.| |
 
 ## Response:
 
