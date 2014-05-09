@@ -4,7 +4,6 @@ _How to get a list of Available resources_
 
 ### Request
 
-
 **Endpoint:** /meta/{language}/{package}
 
 **Method:** GET
@@ -16,7 +15,7 @@ _How to get a list of Available resources_
 |language|path|String|no|representing valid language code|
 |package|path|String|no|representing valid package code|
 
-### Response:
+### Response
 
 #### Structure of a failed response
 ````xml
