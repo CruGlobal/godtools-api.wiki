@@ -59,14 +59,14 @@ No parameters - /meta
 <languages>
   <language code="en">
     <packages>
-      <package code="satisfied" name="Satisfied?" version="1"/>
-      <package code="kgp" name="Knowing God Personally" version="1"/>
-      <package code="fourlaws" name="The Four Spiritual Laws" version="1"/>
+      <package code="satisfied" name="Satisfied?" version="1.1" status="live"/>
+      <package code="kgp" name="Knowing God Personally" version="1.1" status="live"/>
+      <package code="fourlaws" name="The Four Spiritual Laws" version="1.1" status="live"/>
     </packages>
   </language>
   <language code="en_US">
     <packages>
-    <package code="kgp" name="Knowing God Personally" version="1"/>
+    <package code="kgp" name="Knowing God Personally" version="1.1" status="live"/>
     </packages>
   </language>
 </languages>
@@ -78,9 +78,9 @@ With language - /meta/en
 <languages>
   <language code="en">
     <packages>
-      <package code="satisfied" name="Satisfied?" version="1"/>
-      <package code="kgp" name="Knowing God Personally" version="1"/>
-      <package code="fourlaws" name="The Four Spiritual Laws" version="1"/>
+      <package code="satisfied" name="Satisfied?" version="1.1" status="live" />
+      <package code="kgp" name="Knowing God Personally" version="1.1" status="live" />
+      <package code="fourlaws" name="The Four Spiritual Laws" version="1.1" status="live" />
     </packages>
   </language>
 </languages>
