@@ -49,7 +49,7 @@
 | name | String | yes | Display name for package in the current language |
 | icon | String | yes | Filename of icon so it can be displayed in a menu. Can be requested by ...
 |status |String: “live” or “draft” | no | A String representing whether a resource should be shown to everyone or just to translators/content producers. This will not be included if your API key does not give you access to draft resources. |
-| version | Positive Integer | yes | A number that represents the latest version available on the server. You should compare your local version number to this version number to see if the user needs to download a new version of the package. |
+| version | Positive Number | yes | A number that represents the latest version available on the server. You should compare your local version number to this version number to see if the user needs to download a new version of the package. **The major version** refers the version of the overall package.  **The minor version** refers to the version of the translation |
 
 ##### Examples
 
