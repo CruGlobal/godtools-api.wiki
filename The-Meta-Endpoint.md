@@ -92,7 +92,7 @@ With language & package - /meta/en/kgp
 <languages>
   <language code="en">
     <packages>
-      <package code="kgp" name="Knowing God Personally" version="1"/>
+      <package code="kgp" name="Knowing God Personally" version="1.1" status="live"/>
     </packages>
   </language>
 </languages>
