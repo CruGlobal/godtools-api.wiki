@@ -13,6 +13,6 @@ These are required for all requests. They can be sent as request headers or requ
 - 500 - server issue.
 
 ## Available Endpoints
- - [[/meta|meta]]
+ - [[/meta|the meta endpoint]]
  - [[/translations|translations]]
  - [[/packages|packages]]
