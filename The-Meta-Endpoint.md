@@ -50,3 +50,50 @@
 | icon | String | yes | Filename of icon so it can be displayed in a menu. Can be requested by ...
 |status |String: “live” or “draft” | no | A String representing whether a resource should be shown to everyone or just to translators/content producers. This will not be included if your API key does not give you access to draft resources. |
 | version | Positive Integer | yes | A number that represents the latest version available on the server. You should compare your local version number to this version number to see if the user needs to download a new version of the package. |
+
+##### Examples
+
+No parameters - /meta
+
+````xml
+<languages>
+  <language code="en">
+    <packages>
+      <package code="satisfied" name="Satisfied?" version="1"/>
+      <package code="kgp" name="Knowing God Personally" version="1"/>
+      <package code="fourlaws" name="The Four Spiritual Laws" version="1"/>
+    </packages>
+  </language>
+  <language code="en_US">
+    <packages>
+    <package code="kgp" name="Knowing God Personally" version="1"/>
+    </packages>
+  </language>
+</languages>
+````
+
+With language - /meta/en
+
+````xml
+<languages>
+  <language code="en">
+    <packages>
+      <package code="satisfied" name="Satisfied?" version="1"/>
+      <package code="kgp" name="Knowing God Personally" version="1"/>
+      <package code="fourlaws" name="The Four Spiritual Laws" version="1"/>
+    </packages>
+  </language>
+</languages>
+````
+
+With language & package - /meta/en/kgp
+
+````xml
+<languages>
+  <language code="en">
+    <packages>
+      <package code="kgp" name="Knowing God Personally" version="1"/>
+    </packages>
+  </language>
+</languages>
+````
