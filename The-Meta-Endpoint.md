@@ -1,4 +1,4 @@
-_How to get a list of Available resources_
+**Description:** _How to get a list of Available resources_
 
 ## Request
 
