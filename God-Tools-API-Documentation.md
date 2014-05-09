@@ -1,4 +1,4 @@
- ## Headers for all requests
+## Headers for all requests
 
 These are required for all requests. They can be sent as request headers or request parameters. We recommend request headers.
 
