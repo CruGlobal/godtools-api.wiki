@@ -32,7 +32,7 @@ _How to get a list of Available resources_
 <langauges>
     <langauge code="{language-code}">
         <packages>
-            <package code="{package-code}" name="{package-display-name}" icon="{icon-file-name}" type="{interactive/classic}" status="{live/draft}" version={package-version-number} />
+            <package code="{package-code}" name="{package-display-name}" icon="{icon-file-name}" status="{live/draft}" version={package-version-number} />
             ...
         </packages>
     </langauge>
