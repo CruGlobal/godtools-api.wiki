@@ -1,3 +1,7 @@
+## Current DEV API:
+
+http://godtools-elb-1547146041.us-east-1.elb.amazonaws.com/godtools-api/rest/
+
 ## Headers for all requests
 
 These are required for all requests. They can be sent as request headers or request parameters. We recommend request headers.
