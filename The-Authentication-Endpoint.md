@@ -41,7 +41,7 @@
 | Name | Type | Possible Values | Required? | Notes |
 |------|------|-----------------|-----------|-------|
 |authorization|header|String|yes||
-|accessCode|path|String|yes|pass a valid access code to gain ability to perform functions related to new translation versions|
+|accessCode|path|String|no|pass a valid access code to gain receive an access token with ability to perform functions related to new translation versions.  without a code, an authorization token with read-only access to live translations is returned|
 
 ## Response
 
