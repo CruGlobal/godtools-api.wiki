@@ -1,4 +1,5 @@
 _under development, not yet completed!_
+
 **Description:** _How to view current authorization status and request ability to manage translation drafts_
 
 ## Request
