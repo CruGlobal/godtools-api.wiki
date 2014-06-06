@@ -1,6 +1,6 @@
 ## Current DEV API:
 
-http://godtools-elb-1547146041.us-east-1.elb.amazonaws.com/godtools-api/rest
+http://ec2-54-209-152-169.compute-1.amazonaws.com/godtools-api/rest/
 
 ## Headers for all requests
 
