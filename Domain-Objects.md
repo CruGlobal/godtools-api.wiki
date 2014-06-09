@@ -1,2 +1,15 @@
-### Get to know the GodTools domain
+#### Get to know the GodTools domain
 
+See a description of the domain objects, what data is contained in each, and how they combine together to build the GodTools data domain.
+
+### Package
+_The top level object which represents a particular resource served by GodTools.  Examples include: "Knowing God Personally", "Four Spiritual Laws", "Satisfied?"_
+
+
+| Field | Description |
+|---|---|
+| id | Internal unique identifier |
+| name | External package name. ex: "Satisfied?" |
+| code | External text code representing package. ex: "kgp" |
+| default_language_id | Internal identifier of the default Language for the package |
+| onesky_project_id  | Text based ID tying this package to its ID in oneskyapp.com (3rd party translation tool) |
