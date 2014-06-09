@@ -3,7 +3,7 @@
 See a description of the domain objects, what data is contained in each, and how they combine together to build the GodTools data domain.
 
 ### Package
-_The top level object which represents a particular resource served by GodTools.  Examples include: "Knowing God Personally", "Four Spiritual Laws", "Satisfied?"_
+_The top level object which represents a particular resource served by GodTools.  Examples include: "Knowing God Personally", "Four Spiritual Laws", "Satisfied?"._
 
 | Field | Description |
 |---|---|
@@ -14,6 +14,14 @@ _The top level object which represents a particular resource served by GodTools.
 | onesky_project_id  | Text based ID tying this package to its ID in oneskyapp.com (3rd party translation tool) |
 
 ### Language
+_Object which represents that at least one package has been translated into._
+
+| Field | Description |
+|---|---|
+| id | Internal unique identifier |
+| name | External language name. ex: "English" |
+| code | External language code.  [ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) ex: "en" |
+
 
 ### Package Structure
 
