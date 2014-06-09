@@ -10,11 +10,11 @@ _The top level object which represents a particular resource served by GodTools.
 | id | Internal unique identifier |
 | name | External package name. ex: "Satisfied?" |
 | code | External text code representing package. ex: "kgp" |
-| default_language_id | Internal identifier of the default Language for the package |
+| default_language_id | Internal identifier of the default `Language` for the package |
 | onesky_project_id  | Text based ID tying this package to its ID in oneskyapp.com (3rd party translation tool) |
 
 ### Language
-_Object which represents that at least one package has been translated into._
+_Object which represents that at least one `Package` has been translated into._
 
 | Field | Description |
 |---|---|
@@ -22,9 +22,13 @@ _Object which represents that at least one package has been translated into._
 | name | External language name. ex: "English" |
 | code | External language code.  [ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) ex: "en" |
 
-
 ### Package Structure
+_Object which contains the resources's XML structure.  The XML structure defines the pages contained within resource as well as the thumbnails that go along with them.  The `Package Structure` object is versioned.
 
+| Field | Description |
+| id | Internal unique identifier |
+| package_id | Internal identifier of the `Package` for this package structure  |
+| xml_content | The XML which defines the structure of this `Package`. |
 ### Page Structure
 
 ### Translation
