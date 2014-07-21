@@ -15,7 +15,7 @@
 | compressed | query | String (true, false) | no (default: false) | **when true:** the package(s) requested will be returned in a zipped folder with all pages & images included. **when false:** the XML described below will be returned with references to the configuration files for the resources available for requested packages |
 | version | query | Positive Number | no (default: latest available version for package) representing a valid version of requested package.| |
 
-## Response:
+## Response
 
 #### Structure of successful unzipped xml response
 
@@ -45,4 +45,19 @@ With language & package (headers assumed) - /translations/en/kgp
 <content>
   <resource config="448b7c35e7436c8df31f9859ddfff6bd01dae3e.xml" language="en" package="kgp"/>
 </content>
-````
+````
+
+## Request
+
+**Description** - _Create a new Translation version in "Draft" status that can receive updates from a translation tool._
+
+**Endpoint:** /translations/{language}/{package}
+
+**Method:** POST
+
+##### Parameters:
+
+| Name | Type | Possible Values | Required? | Notes |
+|------|------|-----------------|-----------|-------|
+| language | path | String | yes | representing valid language code |
+| package | path | String | yes | representing valid package code |
