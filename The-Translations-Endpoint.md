@@ -33,9 +33,9 @@ With language (headers assumed) - /translations/en
 
 ````xml
 <content>
-  <resource config="413ddc963530c02ab89c3e4ba7633c1bbaedab96.xml" language="en" package="fourlaws"/>
-  <resource config="448b7c35e7436c8df31f9859ddfff6bd01dae3e.xml" language="en" package="kgp"/>
-  <resource config="30b5b990687ee142e975a60559977ae69e2d16.xml" language="en" package="satisfied"/>
+  <resource config="413ddc963530c02ab89c3e4ba7633c1bbaedab96.xml" language="en" package="fourlaws" status="live"/>
+  <resource config="448b7c35e7436c8df31f9859ddfff6bd01dae3e.xml" language="en" package="kgp" status="live"/>
+  <resource config="30b5b990687ee142e975a60559977ae69e2d16.xml" language="en" package="satisfied" status="live"/>
 </content>
 ````
 
