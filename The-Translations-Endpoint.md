@@ -49,7 +49,7 @@ With language & package (headers assumed) - /translations/en/kgp
 
 ## Request
 
-**Description** - _Create a new Translation version in "Draft" status that can receive updates from a translation tool._
+**Description** - _Create a new Translation version in "Draft" status that can receive updates from a translation tool.  This endpoint can be used to update an existing translation, or to begin a translation in a new language_
 
 **Endpoint:** /translations/{language}/{package}
 
@@ -61,3 +61,9 @@ With language & package (headers assumed) - /translations/en/kgp
 |------|------|-----------------|-----------|-------|
 | language | path | String | yes | representing valid language code |
 | package | path | String | yes | representing valid package code |
+
+## Response
+
+- 204 Created: The translation was successfully created.
+- 401 Unauthorized: The authorization header was missing, or the provided authorization headed does not have permission to create translations
+- 404 Not Found: The package passed as path parameter does not exist.
