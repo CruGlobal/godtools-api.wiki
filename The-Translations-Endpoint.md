@@ -46,3 +46,32 @@ With language & package (headers assumed) - /translations/en/kgp
   <resource config="448b7c35e7436c8df31f9859ddfff6bd01dae3e.xml" language="en" package="kgp"/>
 </content>
 ````
+
+
+## Request
+
+**Endpoint:** /translations/{language}/{package}
+
+**Method:** POST
+
+##### Parameters:
+
+| Name | Type | Possible Values | Required? | Notes |
+|------|------|-----------------|-----------|-------|
+| language | path | String | yes | representing valid language code |
+| package | path | String | no | representing valid package code |
+
+## Response:
+
+#### Structure of successful unzipped xml response
+
+````xml
+<content>
+  <resource config="{config-filename}.xml" language="{language-code}" package="{package-code}"/>
+  <resource … />
+  ...
+</content>
+````
+
+##### Examples:
+
