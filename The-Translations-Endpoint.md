@@ -43,7 +43,7 @@ With language & package (headers assumed) - /translations/en/kgp
 
 ````xml
 <content>
-  <resource config="448b7c35e7436c8df31f9859ddfff6bd01dae3e.xml" language="en" package="kgp"/>
+  <resource config="448b7c35e7436c8df31f9859ddfff6bd01dae3e.xml" language="en" package="kgp" status="live"/>
 </content>
 ````
 
