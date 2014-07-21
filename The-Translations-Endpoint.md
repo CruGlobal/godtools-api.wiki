@@ -64,6 +64,27 @@ With language & package (headers assumed) - /translations/en/kgp
 
 ## Response
 
-- 204 Created: The translation was successfully created.
+- 201 Created: The translation was successfully created.
 - 401 Unauthorized: The authorization header was missing, or the provided authorization headed does not have permission to create translations
 - 404 Not Found: The package passed as path parameter does not exist.
+
+## Request
+
+**Description** - _Takes the draft version of a translation and publishes it to live status.  Currently this call assumes there is a version in draft status.  Calling this endpoint w/o setting publish=true (not case sensitive) will yield no changes._
+
+**Endpoint:** /translations/{language}/{package}
+
+**Method:** PUT
+
+##### Parameters:
+
+| Name | Type | Possible Values | Required? | Notes |
+|------|------|-----------------|-----------|-------|
+| language | path | String | yes | representing valid language code |
+| package | path | String | yes | representing valid package code |
+| publish | query | Boolean | no **default:** false | set to true to publish translation to "live" status |
+
+## Response
+ - 204 No Content: publish was successful
+ - 401 Unauthorized: The authorization header was missing, or the provided authorization headed does not have permission to create translations
+ - 404 Not Found: The package passed as path parameter does not exist OR there is no translation in "Draft" status for this package and language.  call POST /translations/{language}/{package} first.
