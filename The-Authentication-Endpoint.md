@@ -14,18 +14,7 @@
 
 ## Response
 
-#### Structure of a failed response
-````xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<error>
-    <error-message>.....</error-message>
-</error>
-````
-
-#### Structure of successful XML response
-````xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-````
+- 204 No Content - Successful response.  authToken response header set.
 
 ##### Examples
 
@@ -45,17 +34,5 @@
 
 ## Response
 
-#### Structure of a failed response
-````xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<error>
-    <error-message>.....</error-message>
-</error>
-````
-
-#### Structure of successful XML response
-````xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-````
-
-##### Examples
+- 204 No Content - Successful response.  authToken response header set.
+- Unauthorized - Invalid access code was passed in.
