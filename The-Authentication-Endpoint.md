@@ -35,4 +35,4 @@
 ## Response
 
 - 204 No Content - Successful response.  authToken response header set.
-- Unauthorized - Invalid access code was passed in.
+- 401 Unauthorized - Invalid access code was passed in.
