@@ -20,5 +20,6 @@ These are required for all requests. They can be sent as request headers or requ
 ## Available Endpoints
  - [[/meta|the meta endpoint]]
  - [[/translations|the translations endpoint]]
+ - [[/drafts|the drafts endpoint]]
  - [[/packages|the packages endpoint]]
  - [[/auth|the authentication endpoint]]
