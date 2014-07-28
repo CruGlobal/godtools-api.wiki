@@ -8,7 +8,7 @@ These are required for all requests. They can be sent as request headers or requ
 
 | Name | Possible Values |  Required | Notes |
 |------|-----------------|-----------|-------|
-|authorization|String|yes|A string matching your API key|
+|Authorization|String|yes|A string matching your API key|
 |interpreter|Positive Integer|no (default: latest)|Represents Interpreter Version. When we change the xml specification in anyway we will increase this value in apps we release. You will need to store this somewhere in your code, preferably a config file.|
 |density|String: High, Medium, Low  |no (default: High)|representing image density as appropriate for requesting device.|
 
