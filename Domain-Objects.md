@@ -23,7 +23,7 @@ _Object which represents that at least one `Package` has been translated into._
 | code | External language code.  [ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) ex: "en" |
 
 ### Package Structure
-_Object which contains the resources's XML structure.  The XML structure defines the pages contained within resource as well as the thumbnails that go along with them.  The `Package Structure` object is versioned.
+_Object which contains the resources's XML structure.  The XML structure defines the pages contained within resource as well as the thumbnails that go along with them.  The `Package Structure` object is versioned._
 
 | Field | Description |
 | id | Internal unique identifier |
