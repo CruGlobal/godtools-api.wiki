@@ -26,9 +26,11 @@ _Object which represents that at least one `Package` has been translated into._
 _Object which contains the resources's XML structure.  The XML structure defines the pages contained within resource as well as the thumbnails that go along with them.  The `Package Structure` object is versioned._
 
 | Field | Description |
+|---|---|
 | id | Internal unique identifier |
 | package_id | Internal identifier of the `Package` for this package structure  |
 | xml_content | The XML which defines the structure of this `Package`. |
+
 ### Page Structure
 
 ### Translation
