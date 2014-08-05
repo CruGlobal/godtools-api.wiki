@@ -91,7 +91,7 @@ With language & package (headers assumed) - /translations/en/kgp
  
 ## Request
  
- **Description** - _Receive a list of all `PageStructure` objects for the given language and package.
+ **Description** - _Receive a list of all `PageStructure` objects for the given language and package._
  
  **Endpoint:** /translations/{language}/{package}/page_structure
  
