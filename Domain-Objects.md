@@ -32,6 +32,13 @@ _Object which contains the resources's XML structure.  The XML structure defines
 | xml_content | The XML which defines the structure of this `Package`. |
 
 ### Page Structure
+_Object which contains the XML structure for each page. The XML structure defines all the items contained within each page and which items need to be translated for each new version._
+
+| Field | Description |
+|---|---|
+| id | Internal unique identified |
+| translation_id | Internal identifier of the translation to which the page belongs |
+| xml_content | The XML which defines the structure of this `Page` |
 
 ### Translation
 
