@@ -99,10 +99,10 @@ With language & package (headers assumed) - /translations/en/kgp
  
 ##### Parameters:
 
- | Name | Type | Possible Values | Required? | Notes |
- |------|------|-----------------|-----------|-------|
- | language | path | String | yes | representing valid language code |
- | package | path | String | yes | representing valid package code |
+| Name | Type | Possible Values | Required? | Notes |
+|------|------|-----------------|-----------|-------|
+| language | path | String | yes | representing valid language code |
+| package | path | String | yes | representing valid package code|
  
 ## Response
  
