@@ -98,6 +98,7 @@ With language & package (headers assumed) - /translations/en/kgp
  **Method:** GET
  
 ##### Parameters:
+
  | Name | Type | Possible Values | Required? | Notes |
  |------|------|-----------------|-----------|-------|
  | language | path | String | yes | representing valid language code |
