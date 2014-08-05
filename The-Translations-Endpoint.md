@@ -89,7 +89,7 @@ With language & package (headers assumed) - /translations/en/kgp
  - 401 Unauthorized: The authorization header was missing, or the provided authorization headed does not have permission to create translations
  - 404 Not Found: The package passed as path parameter does not exist OR there is no translation in "Draft" status for this package and language.  call POST /translations/{language}/{package} first.
  
- ## Request
+## Request
  
  **Description** - _Receive a list of all `PageStructure` objects for the given language and package.
  
@@ -97,22 +97,22 @@ With language & package (headers assumed) - /translations/en/kgp
  
  **Method:** GET
  
- ##### Parameters:
+##### Parameters:
  | Name | Type | Possible Values | Required? | Notes |
  |------|------|-----------------|-----------|-------|
  | language | path | String | yes | representing valid language code |
  | package | path | String | yes | representing valid package code |
  
- ## Response
+## Response
  
  - 200 successful response
  - 401 Unauthorized: The authorization header was missing, or the provided authorization header does not have permission to view contents
  - 404 Not Found: The package or language passed as path parameters do not exist.
  - 500 Internal Server Error: generic error message, usually signifying there is an error in the API code or database
  
- ##### Structure of successful response
+##### Structure of successful response
  
- ````xml
+````xml
 <Page_Structures>
 	<Page_Structure ID="3e107a9e-1eac-48f9-9358-83384c5459cc"/>
 	<Page_Structure ID="f6ef698c-d016-4342-b4dd-f123d43b1f81"/>
