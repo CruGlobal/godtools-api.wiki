@@ -45,3 +45,21 @@ With language & package (headers assumed) - /translations/en/kgp
   <resource config="448b7c35e7436c8df31f9859ddfff6bd01dae3e.xml" language="en" package="kgp" status="draft"/>
 </content>
 ````
+
+## Request
+
+**Endpoint:** /drafts/{language}/{package}/pages/{pageId}
+
+**Method:** GET
+
+##### Parameters:
+
+| Name | Type | Possible Values | Required? | Notes |
+|------|------|-----------------|-----------|-------|
+| language | path | String | yes | representing valid language code |
+| package | path | String | yes | representing valid package code |
+| pageId | path | String (UUID format) | yes | representing valid page ID |
+
+## Response
+
+#### Note: Response is always compressed, and contains just the page requested.  No contents file or config file.
