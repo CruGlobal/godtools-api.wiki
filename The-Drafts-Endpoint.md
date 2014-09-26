@@ -62,4 +62,4 @@ With language & package (headers assumed) - /translations/en/kgp
 
 ## Response
 
-#### Note: Response is always compressed, and contains just the page requested.  No contents file or config file.
+##### Note: Response is always compressed, and contains just the page requested.  No contents file or config file.
