@@ -1,12 +1,10 @@
-**Description:** __How to download or update a package resource w/ XML & images__
+## GET: /packages/{language}/{package}
 
-## Request
+__Download a package resource w/ XML & images__
 
-**Endpoint:** /packages/{language}/{package}
+#### Request
 
-**Method:** GET
-
-Parameters:
+##### Parameters:
 
 | Name | Type | Possible Values | Required? | Notes |
 |------|------|-----------------|-----------|-------|
@@ -15,9 +13,9 @@ Parameters:
 | compressed | query | String (true, false) | no (default: false) | **when true:** the package(s) requested will be returned in a zipped folder with all pages & images included. **when false:** the XML described below will be returned with references to the configuration files for the resources available for requested packages |
 |version | query | Positive Number | no (default: latest available version for package) | representing a valid version of requested package. | 
 
-## Response:
+#### Response:
 
-### Structure of successful unzipped xml response
+##### Structure of successful unzipped xml response
 
 ````xml
 <content>
@@ -27,7 +25,7 @@ Parameters:
 </content>
 ````
 
-**Examples:**
+##### Examples:
 
 With language (headers assumed) - /packages/en
 
