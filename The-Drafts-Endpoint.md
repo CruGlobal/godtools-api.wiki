@@ -1,6 +1,6 @@
-**Description** - _How to download or update a package resource w/ ONLY XML, NO images_
-
 ## GET: /drafts/{language}/{package} 
+
+**Description** - _Download draft of a translation w/ only XML or JSON, no images_
 
 #### Request
 
