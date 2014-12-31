@@ -63,3 +63,29 @@ With language & package (headers assumed) - /translations/en/kgp
 ## Response
 
 ##### Note: Response is always compressed, and contains just the page requested.  No contents file or config file.
+
+## Request
+
+**Endpoint:** /drafts/{language}/{package}/pages/{pageId}
+
+**Method:** PUT
+
+##### Parameters:
+
+| Name | Type | Possible Values | Required? | Notes |
+|------|------|-----------------|-----------|-------|
+| language | path | String | yes | representing valid language code |
+| package | path | String | yes | representing valid package code |
+| pageId | path | String (UUID format) | yes | representing valid page ID |
+
+## Response
+
+
+
+## Request
+
+**Endpoint:** /drafts/{language}/{package}/config
+
+**Method:** GET
+
+## Response
