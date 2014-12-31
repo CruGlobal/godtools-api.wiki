@@ -1,7 +1,8 @@
 ## GET: /translations/{language}/{package}
 
-#### Request
 _Download a translation resource w/ only XML, no images_
+
+#### Request
 
 ##### Parameters:
 
