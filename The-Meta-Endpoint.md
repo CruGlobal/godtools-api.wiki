@@ -1,10 +1,7 @@
-**Description:** _How to get a list of Available resources_
+## GET: /meta/{language}/{package}
 
-## Request
-
-**Endpoint:** /meta/{language}/{package}
-
-**Method:** GET
+#### Request
+_Get a list of Available resources_
 
 ##### Parameters:
 
@@ -13,9 +10,9 @@
 |language|path|String|no|representing valid language code|
 |package|path|String|no|representing valid package code|
 
-## Response
+#### Response
 
-#### Structure of a failed response
+##### Structure of a failed response
 ````xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <error>
@@ -23,7 +20,7 @@
 </error>
 ````
 
-#### Structure of successful XML response
+##### Structure of successful XML response
 ````xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <langauges>
@@ -37,12 +34,12 @@
 </langauges>
 ````
 
-#### Attributes for Language Elements
+##### Attributes for Language Elements
 | Name | Possible Values | Always Present? | Notes |
 |------|-----------------|------------------|------|
 | code | String | yes | a string that represents a unique identifier for that language |
 
-#### Attributes for Package Elements
+##### Attributes for Package Elements
 | Name | Possible Values | Always Present? | Notes |
 |------|-----------------|------------------|------|
 | code | String | yes | A string that represents an non-unique identifier for that package. Will be repeated across languages. It is recommended that if you need a unique identifier that you concatenate the package code, language code and version number. That will uniquely identify the current resource. |
