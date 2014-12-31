@@ -1,6 +1,6 @@
 ## GET: /drafts/{language}/{package} 
 
-**Description** - _Download draft of a translation w/ only XML or JSON, no images_
+_Download draft of a translation w/ only XML or JSON, no images_
 
 #### Request
 
