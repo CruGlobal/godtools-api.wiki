@@ -1,10 +1,7 @@
-**Description** - _How to download or update a package resource w/ ONLY XML, NO images_
+## GET: /translations/{language}/{package}
 
-## Request
-
-**Endpoint:** /translations/{language}/{package}
-
-**Method:** GET
+#### Request
+_Download a translation resource w/ only XML, no images_
 
 ##### Parameters:
 
@@ -15,9 +12,9 @@
 | compressed | query | String (true, false) | no (default: false) | **when true:** the package(s) requested will be returned in a zipped folder with all pages & images included. **when false:** the XML described below will be returned with references to the configuration files for the resources available for requested packages |
 | version | query | Positive Number | no (default: latest available version for package) representing a valid version of requested package.| |
 
-## Response
+#### Response
 
-#### Structure of successful unzipped xml response
+##### Structure of successful unzipped xml response
 
 ````xml
 <content>
@@ -47,13 +44,11 @@ With language & package (headers assumed) - /translations/en/kgp
 </content>
 ````
 
-## Request
+## POST: /translations/{language}/{package}
 
-**Description** - _Create a new Translation version in "Draft" status that can receive updates from a translation tool.  This endpoint can be used to update an existing translation, or to begin a translation in a new language_
+_Create a new Translation version in "Draft" status that can receive updates from a translation tool.  This endpoint can be used to update an existing translation, or to begin a translation in a new language_
 
-**Endpoint:** /translations/{language}/{package}
-
-**Method:** POST
+#### Request
 
 ##### Parameters:
 
@@ -62,19 +57,17 @@ With language & package (headers assumed) - /translations/en/kgp
 | language | path | String | yes | representing valid language code |
 | package | path | String | yes | representing valid package code |
 
-## Response
+#### Response
 
 - 201 Created: The translation was successfully created.
 - 401 Unauthorized: The authorization header was missing, or the provided authorization headed does not have permission to create translations
 - 404 Not Found: The package passed as path parameter does not exist.
 
-## Request
+## PUT: /translations/{language}/{package}
 
-**Description** - _Takes the draft version of a translation and publishes it to live status.  Currently this call assumes there is a version in draft status.  Calling this endpoint w/o setting publish=true (not case sensitive) will yield no changes._
+_Takes the draft version of a translation and publishes it to live status.  Currently this call assumes there is a version in draft status.  Calling this endpoint w/o setting publish=true (not case sensitive) will yield no changes._
 
-**Endpoint:** /translations/{language}/{package}
-
-**Method:** PUT
+#### Request
 
 ##### Parameters:
 
@@ -84,18 +77,18 @@ With language & package (headers assumed) - /translations/en/kgp
 | package | path | String | yes | representing valid package code |
 | publish | query | Boolean | no **default:** false | set to true to publish translation to "live" status |
 
-## Response
+#### Response
  - 204 No Content: publish was successful
  - 401 Unauthorized: The authorization header was missing, or the provided authorization headed does not have permission to create translations
  - 404 Not Found: The package passed as path parameter does not exist OR there is no translation in "Draft" status for this package and language.  call POST /translations/{language}/{package} first.
- 
-## Request
- 
- **Description** - _Receive a list of all `PageStructure` IDs for the given language and package._
- 
- **Endpoint:** /translations/{language}/{package}/page_structure
- 
- **Method:** GET
+
+## GET: /translations/{language}/{package}/page_structure
+
+_Receive a list of all `PageStructure` IDs for the given language and package._
+
+_Not sure this endpoint actually exists... - RC 12/31/14_
+
+#### Request
  
 ##### Parameters:
 
@@ -104,7 +97,7 @@ With language & package (headers assumed) - /translations/en/kgp
 | language | path | String | yes | representing valid language code |
 | package | path | String | yes | representing valid package code|
  
-## Response
+#### Response
  
  - 200 successful response
  - 401 Unauthorized: The authorization header was missing, or the provided authorization header does not have permission to view contents
