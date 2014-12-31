@@ -1,6 +1,6 @@
 ## GET: /packages/{language}/{package}
 
-__Download a package resource w/ XML & images__
+_Download a package resource w/ XML & images_
 
 #### Request
 
