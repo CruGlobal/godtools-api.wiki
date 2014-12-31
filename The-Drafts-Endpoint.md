@@ -1,10 +1,8 @@
 **Description** - _How to download or update a package resource w/ ONLY XML, NO images_
 
-## Request
+## GET: /drafts/{language}/{package} 
 
-**Endpoint:** /drafts/{language}/{package}
-
-**Method:** GET
+#### Request
 
 ##### Parameters:
 
@@ -14,9 +12,9 @@
 | package | path | String | no | representing valid package code |
 | compressed | query | String (true, false) | no (default: false) | **when true:** the package(s) requested will be returned in a zipped folder with all pages & images included. **when false:** the XML described below will be returned with references to the configuration files for the resources available for requested packages |
 
-## Response
+#### Response
 
-#### Structure of successful unzipped xml response
+##### Structure of successful unzipped xml response
 
 ````xml
 <content>
@@ -46,11 +44,9 @@ With language & package (headers assumed) - /translations/en/kgp
 </content>
 ````
 
-## Request
+## GET: /drafts/{language}/{package}/pages/{pageId}
 
-**Endpoint:** /drafts/{language}/{package}/pages/{pageId}
-
-**Method:** GET
+#### Request
 
 ##### Parameters:
 
@@ -60,15 +56,13 @@ With language & package (headers assumed) - /translations/en/kgp
 | package | path | String | yes | representing valid package code |
 | pageId | path | String (UUID format) | yes | representing valid page ID |
 
-## Response
+#### Response
 
 ##### Note: Response is always compressed, and contains just the page requested.  No contents file or config file.
 
-## Request
+## PUT: /drafts/{language}/{package}/pages/{pageId}
 
-**Endpoint:** /drafts/{language}/{package}/pages/{pageId}
-
-**Method:** PUT
+#### Request
 
 ##### Parameters:
 
@@ -78,14 +72,12 @@ With language & package (headers assumed) - /translations/en/kgp
 | package | path | String | yes | representing valid package code |
 | pageId | path | String (UUID format) | yes | representing valid page ID |
 
-## Response
+#### Response
 
 
 
-## Request
+## GET: /drafts/{language}/{package}/config
 
-**Endpoint:** /drafts/{language}/{package}/config
+#### Request
 
-**Method:** GET
-
-## Response
+#### Response
