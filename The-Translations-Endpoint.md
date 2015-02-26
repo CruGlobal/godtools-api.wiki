@@ -121,6 +121,8 @@ _Not sure this endpoint actually exists... - RC 12/31/14_
 
 ## GET: /translations/{language}/{package}/config
 
+_Download a config file.  The config file contains the list of pages and the respective filename for each page that can be retrieved by calling the "get page" endpoint (see below)._
+
 #### Request
 
 ##### Parameters:
@@ -132,6 +134,7 @@ _Not sure this endpoint actually exists... - RC 12/31/14_
 
 #### Response
 
+With language & package (headers assumed) - /translations/en/kgp
 
 ## GET: /translations/{language}/{package}/pages/{pageId}
 
