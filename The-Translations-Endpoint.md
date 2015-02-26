@@ -134,6 +134,75 @@ _Download a config file.  The config file contains the list of pages and the res
 
 #### Response
 
+__Example:__
+
+GET: /translations/en/kgp/config (headers assumed)
+
+````json
+{
+    "packageName": {
+        "title": "Knowing God Personally"
+    },
+    "pageSet": [
+        {
+            "title": "Home",
+            "filename": "42b05b84-6752-4905-b47f-c9b38fe6ef83.xml"
+        },
+        {
+            "title": "1 God Loves You And Created You To Know Him Personally.",
+            "filename": "49aabd78-c728-4cbb-a939-4fd7268135bb.xml"
+        },
+        {
+            "title": "2 We Are Separated From God By Our Sin, So We Cannot Know Him Or Experience His Love.",
+            "filename": "6ef7bb84-76d8-484d-b571-5d2928d50bc6.xml"
+        },
+        {
+            "title": "3 Jesus Is God's Only Solution For Our Sin. Only Through Him Can We Know God And Receive His Love And Forgiveness.",
+            "filename": "bba23be1-2fb2-4616-807b-c2d837358b6e.xml"
+        },
+        {
+            "title": "4 We Must Each Respond To Jesus By Placing Our Trust In Him As Our Saviour And Lord. Only Then Can We Know God Personally.",
+            "filename": "cd3f9b23-149b-438c-8c50-f03816307ee9.xml"
+        },
+        {
+            "title": "These Circles Describe Two Types Of People",
+            "filename": "6e0edeff-db8e-432d-b041-158a0d165550.xml"
+        },
+        {
+            "title": "To Begin A Relationship With God, You Must Give Jesus Everything.",
+            "filename": "6a0804e7-e720-4302-9b3a-834bb89abbcf.xml"
+        },
+        {
+            "title": "You Can Express Your Attitude Toward God Through Prayer.",
+            "filename": "e4165329-a017-453a-b6c8-2e42ec898cdd.xml"
+        },
+        {
+            "title": "What Happens When You Put Your Trust In Jesus?",
+            "filename": "6c18fd6f-4730-44c8-8f03-3cc43306d396.xml"
+        },
+        {
+            "title": "If You Asked Jesus Into Your Life As Saviour And Lord, Many Things Have Happened, Including:",
+            "filename": "09970a11-eff6-434c-a99e-e5c378439662.xml"
+        },
+        {
+            "title": "How Can You Be Sure That All This Has Really Happened?",
+            "filename": "a656863c-abf2-4c96-ba7e-97b8b5c3f756.xml"
+        },
+        {
+            "title": "How To Grow As A Follower Of Jesus",
+            "filename": "d34a3d24-23e5-4665-a401-af962cecba48.xml"
+        },
+        {
+            "title": "Websites To Assist You",
+            "filename": "10b9d34d-5816-4c60-a2d0-a77cb38a399d.xml"
+        }
+    ],
+    "about": {
+        "title": "About",
+        "filename": ""
+    }
+}
+````
 With language & package (headers assumed) - /translations/en/kgp
 
 ## GET: /translations/{language}/{package}/pages/{pageId}
