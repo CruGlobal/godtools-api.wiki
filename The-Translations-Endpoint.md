@@ -203,7 +203,6 @@ GET: /translations/en/kgp/config (headers assumed)
     }
 }
 ````
-With language & package (headers assumed) - /translations/en/kgp
 
 ## GET: /translations/{language}/{package}/pages/{pageId}
 
@@ -218,3 +217,30 @@ With language & package (headers assumed) - /translations/en/kgp
 | pageId | path | String (UUID format) | yes | representing valid page ID |
 
 #### Response
+
+__Example:__
+
+GET: /translations/{language}/{package}/pages/a656863c-abf2-4c96-ba7e-97b8b5c3f756
+
+````json
+{
+    "translatedStrings": {
+        "caaac9b4-8c0a-41c8-b1d8-ebcf5f3d396a": "Thank God often that Jesus is in your life, and that he will never leave you.",
+        "1a37d575-79eb-4c28-9aaa-b1d7a10dcb4d": "In the same way, we can rely on God and trust what he has promised in the Bible, and not depend on the way we feel.",
+        "0fd9adaf-cdba-45c5-81c4-5f7efa20e218": "HOW CAN YOU BE SURE THAT ALL THIS HAS REALLY HAPPENED?",
+        "84cda5a7-6250-43a2-809b-c2ed0e95ac67": "And this is what God has testified: He has given us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have God's Son does not have life. I have written this to you who believe in the name of the Son of God, so that you may know you have eternal life.",
+        "fb9cc164-e14a-4a58-b6ec-f34d2b38e4ae": "Jesus is in your life ...",
+        "64636042-ccea-427f-93fe-288651b576f6": "So what comes next?",
+        "f0a21cfe-ceef-456b-963e-73301e0326ad": "...because God has promised, and he can be trusted.",
+        "4afffabe-3392-46e1-a545-145a799f6e9c": "Although feelings are valid and important, they don't determine what is true. A follower of Jesus lives by trusting in the reliability of God himself and what he has said.",
+        "86baf970-534c-4572-9ec4-6bae9576c180": "You Have the Spirit of Christ",
+        "aa82966a-a0a5-4c38-8693-6cc2f361fb50": "Rely on God",
+        "eb5372af-459f-4d3d-a4ac-4c3b89c84e6b": "What If You Don't Feel Any Different?",
+        "668f5455-9d31-419e-a2a7-59ba58fe9dc3": "To be transported by an aeroplane, we must put our trust in the construction of the aircraft. Our feelings do not influence the fact that the plane will carry us.",
+        "a860d2ef-d295-4ed4-bb61-fa5e27464005": "You can know that the Spirit of Christ lives in you and that you have eternal life from the moment you invited Jesus into your life, because this is what he has promised.",
+        "47379433-1c4d-4abc-bf96-120c52e24574": "Trust Facts Not Feelings",
+        "8dc10789-3ce1-40cb-83cc-fb9f6995add2": "(Romans 8:38-39)",
+        "896a2688-4c05-46e7-b253-a2b41d644ce2": "- 1 John 5:11-13"
+    }
+}
+````
