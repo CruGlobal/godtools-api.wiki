@@ -134,6 +134,9 @@ _Download a config file.  The config file contains the list of pages and the res
 
 #### Response
 
+- 200: Successful request
+- 401: Unauthorized, call authorization endpoint for a generic auth token
+
 __Example:__
 
 GET: /translations/en/kgp/config (headers assumed)
@@ -217,6 +220,11 @@ GET: /translations/en/kgp/config (headers assumed)
 | pageId | path | String (UUID format) | yes | representing valid page ID |
 
 #### Response
+
+- 200: Successful request
+- 400: The requested page ID did not belong to the language and/or package. (most likely)
+- 401: Unauthorized, call authorization endpoint for a generic auth token
+- 404: The requested page was not found
 
 __Example:__
 
