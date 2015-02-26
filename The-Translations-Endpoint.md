@@ -118,3 +118,17 @@ _Not sure this endpoint actually exists... - RC 12/31/14_
 	...
 </Page_Structures>
 ````
+
+## GET: /drafts/{language}/{package}/pages/{pageId}
+
+#### Request
+
+##### Parameters:
+
+| Name | Type | Possible Values | Required? | Notes |
+|------|------|-----------------|-----------|-------|
+| language | path | String | yes | representing valid language code |
+| package | path | String | yes | representing valid package code |
+| pageId | path | String (UUID format) | yes | representing valid page ID |
+
+#### Response
