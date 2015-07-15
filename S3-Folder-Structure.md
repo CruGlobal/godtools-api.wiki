@@ -21,3 +21,7 @@
   - meta
     - all.xml
 - vx.x
+
+### Notes
+- Main download of packages would pull whatever is current, therefore in the "current" directory.
+- When updates happen for something already downloaded, the app would download the current version of the specific resource updated.
