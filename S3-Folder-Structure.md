@@ -21,5 +21,5 @@
   - all.xml
 
 ### Notes
-- Main download of packages would pull whatever is current, therefore in the "current" directory.
-- When updates happen for something already downloaded, the app would download the current version of the specific resource updated.
+- Main download of packages would pull whatever is currently in the packages directory
+- When updates happen for something already downloaded, the app would download the current version of the specific resource updated from the languages directory.
