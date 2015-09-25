@@ -10,7 +10,7 @@
 
 | Name | Type | Possible Values | Required? | Notes |
 |------|------|-----------------|-----------|-------|
-|authorization|header OR query|String|yes||
+|authorization|header OR query param|String|yes||
 
 ## Response
 
